@@ -14,3 +14,23 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## UI design
+
+The application UI has been restyled using Tailwind CSS with inspiration from
+[21st.dev community components](https://21st.dev/community/components) and the
+collection on [PrebuiltUI](https://prebuiltui.com/components). Both sites
+provide numerous ready‑made Tailwind snippets; the classes applied in our
+components borrow freely from their card, form and list layouts.
+
+## Tambo integration
+
+To enable AI‑driven agents that render your own components, install the
+official package and wrap the top level of your app:
+
+```bash
+npm install tambo-ai
+```
+
+In `src/App.jsx` you can uncomment the `TamboProvider` import and register
+components to let the agent render them.
